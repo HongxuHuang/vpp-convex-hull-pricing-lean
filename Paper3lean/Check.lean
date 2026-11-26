@@ -1,0 +1,21 @@
+import Paper3lean
+#print axioms individual_rationality
+#print axioms spending_decomposition
+#print axioms total_uplift_band
+#print axioms idp_two
+#print axioms zero_gap_two
+#print axioms no_linear_equilibrium
+#print axioms idp_fails_three_mines
+#print axioms shapley_folkman_cost
+#print axioms uplift_bound_idp
+#print axioms steinitz
+#print axioms uplift_bound_unconditional
+#print axioms Walks.potential_exists
+#print axioms Net.optimal_potential
+#print axioms Net.cost_ge
+#print axioms Prop1.linear_price_exists
+#print axioms Prop1.mine_best_response
+#print axioms Prop1.equilibrium_exists
+#print axioms Band.box_hull
+#print axioms Band.uplift_bound_band
+#print axioms Band.uplift_bound_idp_band
