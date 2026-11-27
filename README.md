@@ -7,7 +7,7 @@ There is no `sorry`, and every main result depends only on the standard axioms
 | Paper | Lean declaration | File |
 |---|---|---|
 | Proposition 1 (single adjustable stage: linear power prices exist) | `Prop1.linear_price_exists`, `Prop1.mine_best_response`, `Prop1.equilibrium_exists` | `Prop1.lean`, `Flow.lean`, `Potential.lean` |
-| Proposition 2 (series stages: no linear power-price equilibrium) | `no_linear_equilibrium` | `Prop2.lean` |
+| Proposition 2 (series stages: no linear power-price equilibrium) | `Prop2.no_linear_equilibrium`, `Prop2.profile_11_unique` | `Prop2.lean` |
 | Lemma 1 (cost-aware Shapley–Folkman: at most m fractional mines) | `shapley_folkman_cost` | `Theorem2.lean` |
 | Theorem 1 (mine-number-free bound, Steinitz) | `uplift_bound_unconditional`, `steinitz` | `Theorem1.lean`, `Steinitz.lean` |
 | Theorem 2 (bound m·max Δᵢ under IDP) | `uplift_bound_idp` | `Theorem2.lean` |

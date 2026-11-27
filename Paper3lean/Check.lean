@@ -4,7 +4,7 @@ import Paper3lean
 #print axioms total_uplift_band
 #print axioms idp_two
 #print axioms zero_gap_two
-#print axioms no_linear_equilibrium
+#print axioms Prop2.no_linear_equilibrium
 #print axioms idp_fails_three_mines
 #print axioms shapley_folkman_cost
 #print axioms uplift_bound_idp
@@ -19,3 +19,4 @@ import Paper3lean
 #print axioms Band.box_hull
 #print axioms Band.uplift_bound_band
 #print axioms Band.uplift_bound_idp_band
+#print axioms Prop2.profile_11_unique
