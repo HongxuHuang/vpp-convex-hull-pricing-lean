@@ -15,6 +15,7 @@ There is no `sorry`, and every main result depends only on the standard axioms
 | Lemma 2(i) (two mines: IDP) | `idp_two` | `Lemma1.lean` |
 | Lemma 2(ii) (two mines, separable convex costs: zero gap) | `zero_gap_two` | `ZeroGap.lean` |
 | Proposition 3 (IDP fails for three mines) | `idp_fails_three_mines` | `Prop3.lean` |
+| Proposition 4 (price embedding: stage uplift and dual bound never worse than power) | `Embed.embed_holds`, `Embed.uplift_embed`, `Embed.transfer_embed`, `Embed.L_embed`, `Embed.total_uplift_embed`, `Embed.support_embed` | `Embed.lean` |
 | Properties 1–2 and the band uplift inequality | `individual_rationality`, `spending_decomposition`, `total_uplift_band` | `Settlement.lean` |
 
 Theorems 1–2 are stated in primal Dantzig–Wolfe form: for every (optimal) fractional solution

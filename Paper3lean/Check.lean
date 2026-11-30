@@ -20,3 +20,9 @@ import Paper3lean
 #print axioms Band.uplift_bound_band
 #print axioms Band.uplift_bound_idp_band
 #print axioms Prop2.profile_11_unique
+#print axioms Embed.uplift_embed
+#print axioms Embed.transfer_embed
+#print axioms Embed.L_embed
+#print axioms Embed.total_uplift_embed
+#print axioms Embed.support_embed
+#print axioms Embed.embed_holds
